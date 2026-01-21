@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "814459886963",
+    "project_id": "locaguide-cd196",
+    "storage_bucket": "locaguide-cd196.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:814459886963:android:3312562a9607f9202af906",
+        "android_client_info": {
+          "package_name": "com.example.locaguide"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDUyqsUyWIRm_-dAElVhuEhNZyAMGvXTB4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

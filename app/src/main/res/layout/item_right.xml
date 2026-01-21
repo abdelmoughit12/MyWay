@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:padding="8dp"
+    android:layout_height="wrap_content"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <RelativeLayout
+        android:layout_width="300dp"
+        android:layout_height="wrap_content"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentRight="true">
+
+    <de.hdodenhof.circleimageview.CircleImageView
+        android:id="@+id/pictors"
+        android:layout_width="@dimen/_40sdp"
+        android:layout_height="@dimen/_38sdp"
+        android:layout_marginTop="2dp"
+        android:layout_marginBottom="2dp"
+        android:padding="1dp"
+        android:src="@drawable/person"
+        tools:ignore="MissingClass" />
+
+    <TextView
+        android:id="@+id/messagetext"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginTop="@dimen/_10sdp"
+        android:layout_marginLeft="@dimen/_5sdp"
+        android:layout_marginBottom="32dp"
+        android:layout_toEndOf="@+id/pictors"
+        android:background="@drawable/receiver_message_background"
+        android:text="msg"
+        android:textSize="@dimen/_12sdp"
+        android:textStyle="bold" />
+    </RelativeLayout>
+</RelativeLayout>

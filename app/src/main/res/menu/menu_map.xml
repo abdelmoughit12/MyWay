@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+   <item
+       android:id="@+id/mapNone"
+       android:title="None"
+       android:visible="true"/>
+    <item
+        android:id="@+id/mapNormal"
+        android:title="Normal"
+        android:visible="true"/>
+    <item
+        android:id="@+id/mapSatellite"
+        android:title="Sattelite"
+        android:visible="true"/>
+    <item
+        android:id="@+id/mapHybrid"
+        android:title="Hybrid"
+        android:visible="true"/>
+    <item
+        android:id="@+id/mapTerrain"
+        android:title="Terrain"
+        android:visible="true"/>
+
+</menu>

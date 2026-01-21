@@ -1,0 +1,37 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/navHome"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:title="Home"
+        android:background="@drawable/menu_item_selector"
+        android:icon="@drawable/baseline_add_home_work_24"
+       />
+    <item
+        android:id="@+id/navchat"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:title="Chat"
+        android:background="@drawable/menu_item_selector"
+        android:icon="@drawable/baseline_chat_24"
+        />
+    <item
+        android:id="@+id/navfavorite"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:title="Favorite Places"
+        android:background="@drawable/menu_item_selector"
+        android:icon="@drawable/favorite"
+         />
+
+    <item
+        android:id="@+id/navProfile"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:title="Profile"
+        android:background="@drawable/menu_item_selector"
+        android:icon="@drawable/person"
+         />
+
+</menu>

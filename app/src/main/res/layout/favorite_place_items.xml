@@ -1,0 +1,38 @@
+<!-- res/layout/item_top_place.xml -->
+<FrameLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    app:cardElevation="40dp"
+    app:circularflow_radiusInDP="5dp"
+    android:layout_marginBottom="@dimen/_3ssp"
+    android:background="@drawable/bgresc"
+
+    android:layout_marginTop="@dimen/_3ssp"
+    app:layout_constraintCircleRadius="@dimen/_3ssp"
+    android:padding="1dp">
+
+
+
+
+
+
+            <TextView
+                android:id="@+id/textTopPlaceName"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/_85sdp"
+
+                android:layout_marginTop="5dp"
+                android:layout_marginBottom="2dp"
+                android:layout_gravity="center"
+                android:text="top"
+                android:textSize="17sp"
+                android:textStyle="bold" />
+
+
+
+
+</FrameLayout>
